@@ -1,0 +1,13 @@
+.single-tehnostar_service .text_content h2,
+.single-tehnostar_service .text_content a,
+.single-tehnostar_service .text_content p {
+	margin-bottom: 20px;
+}
+
+.single-tehnostar_service .text_content ul {
+	margin-bottom: 10px;
+}
+
+.single-tehnostar_service .text_content li {
+	margin-bottom: 5px;
+}
